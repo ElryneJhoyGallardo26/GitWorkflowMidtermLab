@@ -1,3 +1,3 @@
 
 
-Project: Git Workflow Lab
+Project: Git Workflow Lab Midterm Lab: Git Workflow
